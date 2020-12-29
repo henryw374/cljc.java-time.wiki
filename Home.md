@@ -30,6 +30,8 @@ Not the same, but similar: http://widdindustries.com/ecma-temporal-vs-java-time/
 
 * just use Temporal... but have a more temporal focused api
 > ie not a java.time mirror, but Temporal mirror - and use java.time on jvm
+see https://github.com/henryw374/Temporal.jvm
+
 
 Lots of options. would all be significant effort.  
 

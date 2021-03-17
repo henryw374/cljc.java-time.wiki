@@ -2,7 +2,7 @@
 
 How long until Temporal a) done, b) requires polyfill?
 
-## API we want
+## Ideal API:
 I think having an API that mirrors another, such as java.time has value because:
 
 * No need to document it
@@ -32,7 +32,6 @@ Not the same, but similar: http://widdindustries.com/ecma-temporal-vs-java-time/
 > ie not a java.time mirror, but Temporal mirror - and use java.time on jvm
 see https://github.com/henryw374/Temporal.jvm
 
-
-Lots of options. would all be significant effort.  
-
-I'm unlikely to even start in earnest without funding.
+* minimal cross platform clojure api: https://github.com/henryw374/tempo
+    this will be much easier to write and support than a 'java.time on js' impl - so taking this direction unless
+more time/funding comes my way
